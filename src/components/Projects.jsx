@@ -35,22 +35,9 @@ const projects = [
             icon: 'code',
         },
     },
+
     {
         num: '03',
-        title: 'University Portal',
-        category: 'Web Design',
-        desc: 'An educational institution website built with React and Tailwind CSS, providing clean course catalog browsing, admissions layout, and modern responsive structuring.',
-        tech: ['React.js', 'Tailwind CSS', 'Web Design'],
-        image: University,
-        github: 'https://github.com/Seven742/University-app',
-        primaryAction: {
-            label: 'View Code',
-            href: 'https://github.com/Seven742/University-app',
-            icon: 'code',
-        },
-    },
-    {
-        num: '04',
         title: 'Polytechnic Institute of Kampong Thom Province',
         category: 'Web Design',
         desc: 'A modern web application for restaurants that allows customers to scan a QR code at their table to view the menu and place orders directly from their smartphone.',
@@ -63,7 +50,7 @@ const projects = [
         },
     },
     {
-        num: '05',
+        num: '04',
         title: 'Restaurant QR Ordering',
         category: 'Web Application',
         desc: 'A modern web application for restaurants that allows customers to scan a QR code at their table to view the menu and place orders directly from their smartphone.',
